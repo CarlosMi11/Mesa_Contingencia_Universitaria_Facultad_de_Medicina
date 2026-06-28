@@ -10,4 +10,6 @@ Link de ayuda psicologica: https://campus.paho.org/es/curso/primera-ayuda-psicol
 
 UCV Aparecidos: https://ucv-aparecidos.vercel.app/
 
+Insumos Médicos UCV: https://conecta-salud-two.vercel.app/
+
 ## BASE DE DATOS EN SQL SERVER
