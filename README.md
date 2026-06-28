@@ -8,4 +8,6 @@ Form : [https://form.gle/eb4nQuSj3kCcdPdN8](https://forms.gle/eb4nQuSj3kCcdPdN8)
 
 Link de ayuda psicologica: https://campus.paho.org/es/curso/primera-ayuda-psicologica-pap-en-el-manejo-de-emergencias
 
+UCV Aparecidos: https://ucv-aparecidos.vercel.app/
+
 ## BASE DE DATOS EN SQL SERVER
