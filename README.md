@@ -4,7 +4,7 @@
 
 Link grupo de whatsapp: [https://whatsapp.com/channel/0029VbCbri3SPO0rfDIblT16](https://whatsapp.com/channel/0029VbCbri35PO0rfDIblT16)
 
-Form : https://form.gle/eb4nQuSj3kCcdPdN8
+Form : [https://form.gle/eb4nQuSj3kCcdPdN8](https://forms.gle/eb4nQuSj3kCcdPdN8)
 
 Link de ayuda psicologica: https://campus.paho.org/es/curso/primera-ayuda-psicologica-pap-en-el-manejo-de-emergencias
 
